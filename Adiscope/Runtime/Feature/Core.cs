@@ -70,6 +70,7 @@ namespace Adiscope.Feature
 
         public void SetRewardedCheckParam(string param) { this.client.SetRewardedCheckParam(param); }
 
+        public void SetMetadata(string data) { this.client.SetMetadata(data); }
 
         public void SetLuckyEventAppId(string eventId, string pid)
         {

@@ -258,6 +258,18 @@ namespace Adiscope.Internal.Platform.Android
             }
         }
 
+        public void SetMetadata(string data)
+        {
+            using (AndroidJavaClass jc = new AndroidJavaClass(Values.PKG_ADISCOPE))
+            {
+                if (jc == null)
+                {
+                    Debug.LogError("Android.CoreClient<SetMetadata> " + Values.PKG_ADISCOPE + ": null");
+                }
+                jc.CallStatic(Values.MTD_SET_METADATA, data ?? "");
+            }
+        }
+
         public void SetLuckyEventAppId(string eventId, string pid) {
             _luckyEventId = eventId;
             _luckyEventPid = pid;

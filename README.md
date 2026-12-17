@@ -1,14 +1,14 @@
 # Adiscope Unity Package Manager
-[![GitHub package.json version](https://img.shields.io/badge/Unity-5.6.0-blue)](../../releases)
-[![GitHub package.json version](https://img.shields.io/badge/Android-5.6.0-blue)](https://github.com/adiscope/Adiscope-Android-Sample)
+[![GitHub package.json version](https://img.shields.io/badge/Unity-5.6.1-blue)](../../releases)
+[![GitHub package.json version](https://img.shields.io/badge/Android-5.6.1-blue)](https://github.com/adiscope/Adiscope-Android-Sample)
 [![GitHub package.json version](https://img.shields.io/badge/iOS-5.6.0-blue)](https://github.com/adiscope/Adiscope-iOS-Sample)
-[![GitHub package.json version](https://img.shields.io/badge/Flutter-5.6.0-blue)](https://pub.dev/packages/adiscope_flutter_plugin)
+[![GitHub package.json version](https://img.shields.io/badge/Flutter-5.6.1-blue)](https://pub.dev/packages/adiscope_flutter_plugin)
 [![GitHub package.json version](https://img.shields.io/badge/ReactNative-5.3.0-blue)](https://www.npmjs.com/package/@adiscope.ad/adiscope-react-native)
 
 - ⚠️ **Unity Editor 2022.x ~ 2022.3.9f1 에서 iOS xcode16 빌드 시 사용 불가**
 - Unity Editor : 2021.3.8f1+, 2022.3.10f1+, 6000.1.3f1, 6000.1.11f1, 6000.1.12f1
 - Android Target API Level : 31+
-- Android Minimum API Level : 21
+- Android Minimum API Level : 23
 - iOS Minimum Version : 13.0
 - Xcode Minimum Version : Xcode 16.0
 <details>
@@ -24,17 +24,17 @@
 | Chartboost          | 9.14.0          | 9.11.0       |
 | DT Exchange         | 8.4.7           | 8.4.6        |
 | InMobi              | 11.5.0          | 11.5.0       |
-| Ironsource          | 9.6.0           | 9.4.0.0      |
+| Ironsource          | -               | 9.4.0.0      |
 | Liftoff(Vungle)     | 7.7.8           | 7.7.2        |
 | Line                | 3000.0.1        | 3.0.1        |
 | Meta(Fan)           | 6.21.0          | 6.21.1       |
-| Mintegral(Mobvista) | 17.1.51         | 8.1.3        |
+| Mintegral(Mobvista) | 17.2.31         | 8.1.3        |
 | Moloco              | 4.8.0           | 4.5.1        |
 | Ogury               | 6.2.2           | 5.2.1        |
 | Pangle              | 8.1.0.5         | 8.2.1.0      |
 | Pubmatic            | 5.4.1           | 5.1.0        |
-| TNKPub              | 7.25.05         | 1.25         |
-| Unity Ads           | 4.16.6          | 4.16.5       |
+| TNKPub              | 7.25.19         | 1.25         |
+| Unity Ads           | 4.22.0          | 4.16.5       |
 | Verve               | 3.8.1           | -            |
 
 > 기존 gms SDK 사용중인 퍼블리셔는 admob 혹은 max 어댑터 사용 시 25버전으로 마이그레이션 필요 [(관련 문서)](https://developers.google.com/admob/android/migration?hl=en)

@@ -186,6 +186,10 @@ namespace Adiscope.Internal.Platform.MockPlatform
             
         }
 
+        public void SetMetadata(string data)
+        {
+        }
+
         public void SetLuckyEventAppId(string eventId, string pid) {
 
         }

@@ -24,6 +24,7 @@ namespace Adiscope.Internal.Interface
         void SetUserIdChild(string userId, int child);
         void GetUnitStatus(string unitId, Action<AdiscopeError, UnitStatus> callback);
         void SetRewardedCheckParam(string param);
+        void SetMetadata(string data);
 
         void SetLuckyEventAppId(string eventId, string pid);
         void SetLuckyEventUseSafeAreaWebView(bool useSafeArea);

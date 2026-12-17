@@ -84,6 +84,12 @@ Adiscope.Sdk.GetCoreInstance().SetRewardedCheckParam(param);
 - 내부 설정 후 사용 가능 ( 담당자에게 요청 부탁 )
 - param은 Base64 Encoded(UTF8)를 처리 후 1000자내로 설정
 
+### Set Metadata (Android 전용)
+```csharp
+Adiscope.Sdk.GetCoreInstance().SetMetadata(data);
+```
+- 담당자와 협의된 매체만 사용 (SDK 5.6.1 이상)
+
 ### Unit Status Info
 ```csharp
 Adiscope.Sdk.GetCoreInstance().GetUnitStatus(UNIT_ID, (error, unitStatus) => {

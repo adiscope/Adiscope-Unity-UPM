@@ -186,6 +186,10 @@ namespace Adiscope.Internal.Platform.IOS
                 throw new System.ArgumentException();
         }
 
+        public void SetMetadata(string data)
+        {
+        }
+
         
         [DllImport ("__Internal")]
 		private static extern void setLuckyEventAppId(string eventId, string pid);
